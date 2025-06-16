@@ -107,7 +107,7 @@ You should see the HTML page for the Flask app.
   nc -vz <ec2_public_ip> 80
   ```
 
-- You may have to change google chrome security ysettings or delete cookies.
+- Check http vs https
 
 ---
 
