@@ -4,7 +4,7 @@
 Starting in local repo folder `lablink/lablink-allocator`
 1. Initialize allocator terraform state locally using AWS CLI
 ```
-AWS_PROFILE=711387140753_PowerUserAccess terraform init -backend-config=backend-dev.hcl -reconfigure
+terraform init -backend-config=backend-dev.hcl -reconfigure
 ```
 
 2. Plan terraform resources 
@@ -34,12 +34,12 @@ AWS_PROFILE=711387140753_PowerUserAccess terraform plan -var="resource_suffix=de
 
 3. Apply changes
 ```
-AWS_PROFILE=711387140753_PowerUserAccess terraform apply -var="resource_suffix=dev"
+terraform apply -var="resource_suffix=dev"
 ```
 
 4. Get pem key for SSH into EC2 instance
 ```
-AWS_PROFILE=711387140753_PowerUserAccess terraform output -raw private_key_pem > ~/lablink-key-dev.pem
+terraform output -raw private_key_pem > ~/lablink-key-dev.pem
 ```
 ```
 chmod 600 ~/lablink-key-dev.pem
@@ -52,7 +52,7 @@ ssh -i ~/lablink-key-dev.pem ubuntu@<ec2_public_ip>
 
 6. When you are ready, destroy resources
 ```
-AWS_PROFILE=711387140753_PowerUserAccess terraform destroy -var="resource_suffix=dev"
+terraform destroy -var="resource_suffix=dev"
 ```
 
 7. If you started any VMs, you can terminate those using the "Terraform Destroy" github action workflow using "Run workflow" at 
@@ -108,7 +108,7 @@ You should see the HTML page for the Flask app.
   nc -vz <ec2_public_ip> 80
   ```
 
-- You may have to change google chrome security ysettings or delete cookies.
+- Check http vs https
 
 ---
 
