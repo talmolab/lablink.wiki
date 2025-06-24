@@ -88,11 +88,12 @@ Or use `sudo docker ...` commands.
   ```bash
   sudo docker ps
   sudo docker logs <container_id>
+  cat /var/log/cloud-init-output.log
+  ```
 
 - Interact with container
   ```
   sudo docker exec -it <container_id> /bin/bash 
-  cat /var/log/cloud-init-output.log
   ```
 
 - Test with:
