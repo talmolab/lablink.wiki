@@ -13,6 +13,14 @@ This document outlines the testing workflow for **LabLink**. It includes the ste
 
 This is because integration tests require a specific environment setup that is not feasible to automate in the CI environment. Also, the unit tests are **mock tests**, meaning they do not interact with real external systems or databases.
 
+## 🧪 Local Testing for Lablink Client Service
+
+To run tests locally, follow these steps:
+1. **Install Pytest**: You can use `pip install pytest` to install pytest for Python testing.
+2. **Go to the LabLink Client Service Directory**: Navigate to the directory where the LabLink code is located.
+3. **Run Tests**: Execute the tests using the command `PYTHONPATH=. pytest` in the terminal.
+4. **View Test Results**: After the tests have run, you can view the results in the terminal output. Look for any failed tests and investigate the issues.
+
 ## 🖥️ Test Update Inuse Status Feature in LabLink Client Service
 
 To test the **"Update Inuse Status"** feature in the LabLink client service (`update_inuse_status.py`), follow these steps:
