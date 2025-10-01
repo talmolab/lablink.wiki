@@ -2,6 +2,10 @@
 
 ## 🧩 Deployment via GitHub Actions
 
+### Prerequisites:
+
+- The deployment process requires to set the ARN of an IAM role with appropriate permissions in the GitHub repository secrets as `AWS_ROLE_ARN`.
+
 | Trigger | Environment | Image Tag Used |
 |--------|-------------|----------------|
 | Push to `main` | **Production** | `linux-amd64-<git_sha>` (pinned) |
